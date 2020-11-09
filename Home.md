@@ -32,7 +32,7 @@ This extension will analyze .das source files.
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 This extension is compatible with all AIP versions 8.3.x  
-# JasperReports versions compatibility
+# DMSII versions compatibility
 
 This extension is compatible with all known versions versions of A Series DMSII Data and Structure Definition Language (DASDL).  
 
