@@ -50,7 +50,7 @@ Once registered, this extension is integrated to the normal process of a Univers
 # Operation instructions
 ## Source preparation and analysis configuration instructions
 
-Deliver your Java source code as normal.  
+Deliver your ALGOL, COBOL or FORTRAN source code as normal.  
 There is no preprocessor required for .das files (DMSII DASDL source file).  
   
 Create manually an Analysis Unit for **language DMSII** and select the **root** of source code in **Deploy folder**.  
