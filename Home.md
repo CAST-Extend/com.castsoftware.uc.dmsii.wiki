@@ -1,0 +1,111 @@
+Welcome to the com.castsoftware.uc.dmsii wiki!
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+
+The extension is published under GNU LGPL v3 open source license
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#aipcompatibility)
+- [Supported DBMS servers](#supporteddbms)
+- [Configuration instructions](#configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#analysis)
+   - [Checks to be performed upon analysis](#checks)
+- [What results can you expect?](#expect)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#limitations)
+- [Release Notes](#rn)
+
+<a name="introduction"></a>
+# Introduction 
+This extension adds support, for **DMSII** (a Network-oriented database in Unisys environment).  
+It modelize the main artifacts of this participating DB.  
+
+<a name="situation"></a>
+# In what situation should you install this extension?
+When your ALGOL or COBOL application use DMSII as the participating database.
+You want links from these programs to the database artifacts.  
+This extension will analyze .das source files.  
+
+<a name="aipcompatibility"></a>
+# CAST AIP versions compatibility
+This extension is compatible with all AIP versions 8.3.x  
+# JasperReports versions compatibility
+
+This extension is compatible with all known versions versions of A Series DMSII Data and Structure Definition Language (DASDL).  
+
+
+<a name="supporteddbms"></a>
+# Supported DBMS servers
+N/A
+
+<a name="configuration"></a>
+# Configuration instructions
+Once registered, this extension is integrated to the normal process of a Universal analysis.  
+
+
+<a name="operation"></a>
+# Operation instructions
+## Source preparation and analysis configuration instructions
+
+Deliver your Java source code as normal.  
+There is no preprocessor required for .das files (DMSII DASDL source file).  
+  
+Create manually an Analysis Unit for **language DMSII** and select the **root** of source code in **Deploy folder**.  
+
+## Analysis processing
+
+Analysis will be conducted as follow:       
+* The UA engine will run on the selected source code, and save DMSII objects in the Analysis Service.  
+  * This task produces a log file, important to check.             
+
+## Checks to be performed upon analysis
+
+As for any analysis, the following checks must be performed in order to ensure correct results:       
+* Check the logs described above:
+  * Error should be fixed.
+  * Warning messages should be explained or fixed                
+
+* Check Analysis Unit content
+  * Check at least that the AU content has a reasonable number of DMSII Data Set objects.   
+- Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
+- Adapt the LanguagePattern.xml's regexp if needed.
+
+<a name="expect"></a>
+# What results can you expect?
+Custom objects will be created in Analysis Service as follow:
+
+## List of custom objects
+| ID          | Custom object type    | 
+| ------------|:----------------------|
+| 2112005     | DMSII Data Set        |
+| 2112006     | DMSII Direct Data Set |
+
+## Sample graphical view in Enlighten
+
+TOBE
+
+
+<a name="links"></a>
+## Links
+N/A
+
+<a name="rules"></a>
+## List of quality rules
+none at this time
+
+<a name="knownIssues"></a>
+# Known issues
+None
+
+<a name="limitations"></a>
+None
+
+<a name="rn"></a>
+# Release Notes
+## Version 1.0.1
+First published version  
+
+
