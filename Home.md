@@ -106,6 +106,10 @@ None
 <a name="rn"></a>
 # Release Notes
 ## Version 1.0.1
+First internal version  
+
+## Version 1.0.2
+Packaging and documentation   
 First published version  
 
 
