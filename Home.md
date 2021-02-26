@@ -14,6 +14,9 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#analysis)
    - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
+   - [List of custom objects](#objects)
+   - [List of links](#links)
+   - [Sample graphical view in Enlighten](#graphical)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#rn)
@@ -75,14 +78,18 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 <a name="expect"></a>
 # What results can you expect?
-Custom objects will be created in Analysis Service as follow:
 
+Custom DMSII objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | Custom object type    | 
 | ------------|:----------------------|
 | 2112005     | DMSII Data Set        |
 | 2112006     | DMSII Direct Data Set |
 
+
+<a name="links"></a>
+## List of links
+The following links are created when this extension is used with the COBOL source files analyzed with the Mainframe Analyzers.   
 
 | link type       | Caller type     | Callee type     | Detection pattern                                               | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
@@ -95,7 +102,6 @@ Custom objects will be created in Analysis Service as follow:
 | useDeleteLink| CAST_COBOL_SavedProgram   | DMSIIDataSet,DMSIIDirectDataSet| DELETE DATASET, REMOVE DATASET          |
 | accessCloseLink| CAST_COBOL_SavedProgram   |  DMSIIDb| CLOSE DATABASE          |
 | accessReadLink| CAST_COBOL_SavedProgram   |  DMSIIDataSet,DMSIIDirectDataSet| FIND DATASET           |
-
 
 
 ## Sample graphical view in Enlighten
@@ -128,6 +134,6 @@ Packaging and documentation
 First published version  
 
 ## Version 1.0.3
-Added support to Unisys Cobol with DMSII
+Added support to Unisys Cobol with DMSII : links are created automatically.   
 
 
