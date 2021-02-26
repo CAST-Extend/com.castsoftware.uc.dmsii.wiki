@@ -109,10 +109,6 @@ The following links are created when this extension is used with the COBOL sourc
 TOBE
 
 
-<a name="links"></a>
-## Links
-N/A
-
 <a name="rules"></a>
 ## List of quality rules
 none at this time
