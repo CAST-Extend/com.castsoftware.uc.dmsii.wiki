@@ -14,7 +14,6 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#analysis)
    - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
-- [List of links between custom objects](#expectlinks)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#rn)
@@ -84,7 +83,6 @@ Custom objects will be created in Analysis Service as follow:
 | 2112005     | DMSII Data Set        |
 | 2112006     | DMSII Direct Data Set |
 
-<a name="expectlinks"></a>
 
 | link type       | Caller type     | Callee type     | Detection pattern                                               | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
