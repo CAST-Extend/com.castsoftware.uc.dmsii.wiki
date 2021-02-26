@@ -112,4 +112,7 @@ First internal version
 Packaging and documentation   
 First published version  
 
+## Version 1.0.3
+Added support to Unisys Cobol with DMSII
+
 
