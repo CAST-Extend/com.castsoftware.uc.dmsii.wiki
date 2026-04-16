@@ -37,8 +37,11 @@ This extension will analyze .das source files.
 This extension is compatible with all AIP versions 8.3.x  
 # DMSII versions compatibility
 
-This extension is compatible with all known versions versions of A Series DMSII Data and Structure Definition Language (DASDL).  
-
+This extension is compatible with all known versions versions of **A Series DMSII** Data and Structure Definition Language (DASDL).  
+DMSII (Data Management System II) has been developed by Burroughs, which later merged into Unisys.
+Runs exclusively on the Unisys MCP platform (the ClearPath MCP line, formerly Burroughs mainframes)
+It is the native database management system for that environment.
+It uses its own data definition language (DASDL) and is tightly integrated with the MCP operating system and COBOL/ALGOL environments
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
